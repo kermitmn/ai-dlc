@@ -1,0 +1,18 @@
+{
+  "slug": "<slug>",
+  "title": "<Title>",
+  "phase": "spec",
+  "status": "in_progress",
+  "updated": "<ISO-8601>",
+  "artifacts": {
+    "spec": "00-spec.md",
+    "research": "01-research.md",
+    "plan": "02-plan.md",
+    "critique": "02-plan-critique.md",
+    "tests": "03-tests.md",
+    "changes": "04-changes.md",
+    "verification": "05-verification.md"
+  },
+  "attempts": {},
+  "history": []
+}

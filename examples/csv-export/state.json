@@ -1,0 +1,22 @@
+{
+  "slug": "csv-export",
+  "title": "CSV export for contacts",
+  "phase": "plan",
+  "status": "done",
+  "updated": "2026-11-22T16:10:00Z",
+  "artifacts": {
+    "spec": "00-spec.md",
+    "research": "01-research.md",
+    "plan": "02-plan.md",
+    "critique": "02-plan-critique.md",
+    "tests": "03-tests.md",
+    "changes": "04-changes.md",
+    "verification": "05-verification.md"
+  },
+  "attempts": {},
+  "history": [
+    { "at": "2026-11-22T14:00:00Z", "phase": "spec", "event": "status Ready" },
+    { "at": "2026-11-22T15:20:00Z", "phase": "research", "event": "readiness Ready" },
+    { "at": "2026-11-22T16:10:00Z", "phase": "plan", "event": "approved, critique Pass" }
+  ]
+}
